@@ -1,51 +1,27 @@
 {
- "generated_at": "2026-12-03T01:20:08+08:00",
- "today": "2026-12-03",
+ "generated_at": "2026-12-04T05:25:19+08:00",
+ "today": "2026-12-04",
  "health": {
   "ok": false,
-  "complete_count": 1294,
-  "ongoing_count": 914,
+  "complete_count": 1295,
+  "ongoing_count": 915,
   "notice_found": false,
   "warnings": [
    "公告 3799 解析不到作品清單"
   ],
-  "checked_at": "2026-12-03T01:20:08+08:00"
+  "checked_at": "2026-12-04T05:25:19+08:00"
  },
  "upcoming": null,
  "newly_completed": [
   {
-   "title": "[禁慾即死短篇]難道你那裡也是觸手?",
-   "no": "10020",
+   "title": "馴悍記",
+   "no": "11567",
    "genre": "大人系",
    "likes": "賞我個讃",
-   "href": "https://www.webtoons.com/zh-hant/romance-m/are-you-tentacles-down-there-too/list?title_no=10020",
-   "thumb": "thumbs/10020.jpg"
-  },
-  {
-   "title": "現在不是享受被愛的時候",
-   "no": "8044",
-   "genre": "歐式宮廷",
-   "likes": "15,523",
-   "href": "https://www.webtoons.com/zh-hant/western-palace/not-the-time-for-love/list?title_no=8044",
-   "thumb": "thumbs/8044.jpg"
-  },
-  {
-   "title": "[禁慾即死短篇]馴服野狼的方法",
-   "no": "10019",
-   "genre": "大人系",
-   "likes": "賞我個讃",
-   "href": "https://www.webtoons.com/zh-hant/romance-m/how-to-tame-a-wolf/list?title_no=10019",
-   "thumb": "thumbs/10019.jpg"
-  },
-  {
-   "title": "[禁慾即死短篇]夫人徹夜未眠",
-   "no": "10021",
-   "genre": "大人系",
-   "likes": "賞我個讃",
-   "href": "https://www.webtoons.com/zh-hant/romance-m/the-restless-nights-of-a-noble-lady/list?title_no=10021",
-   "thumb": "thumbs/10021.jpg"
+   "href": "https://www.webtoons.com/zh-hant/romance-m/the-taming-of-the-shrew/list?title_no=11567",
+   "thumb": "thumbs/11567.jpg"
   }
  ],
- "completed_total": 1294,
- "ongoing_total": 914
+ "completed_total": 1295,
+ "ongoing_total": 915
 }
