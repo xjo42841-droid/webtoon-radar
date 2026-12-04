@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T05:25:19+08:00",
+ "generated_at": "2026-12-04T18:58:27+08:00",
  "today": "2026-12-04",
  "health": {
   "ok": false,
@@ -9,19 +9,10 @@
   "warnings": [
    "公告 3799 解析不到作品清單"
   ],
-  "checked_at": "2026-12-04T05:25:19+08:00"
+  "checked_at": "2026-12-04T18:58:27+08:00"
  },
  "upcoming": null,
- "newly_completed": [
-  {
-   "title": "馴悍記",
-   "no": "11567",
-   "genre": "大人系",
-   "likes": "賞我個讃",
-   "href": "https://www.webtoons.com/zh-hant/romance-m/the-taming-of-the-shrew/list?title_no=11567",
-   "thumb": "thumbs/11567.jpg"
-  }
- ],
+ "newly_completed": [],
  "completed_total": 1295,
  "ongoing_total": 915
 }
