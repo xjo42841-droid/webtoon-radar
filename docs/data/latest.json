@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-04T18:58:27+08:00",
- "today": "2026-12-04",
+ "generated_at": "2026-12-05T11:29:23+08:00",
+ "today": "2026-12-05",
  "health": {
   "ok": false,
   "complete_count": 1295,
-  "ongoing_count": 915,
+  "ongoing_count": 916,
   "notice_found": false,
   "warnings": [
    "公告 3799 解析不到作品清單"
   ],
-  "checked_at": "2026-12-04T18:58:27+08:00"
+  "checked_at": "2026-12-05T11:29:23+08:00"
  },
  "upcoming": null,
  "newly_completed": [],
  "completed_total": 1295,
- "ongoing_total": 915
+ "ongoing_total": 916
 }
