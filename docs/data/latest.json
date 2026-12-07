@@ -1,27 +1,18 @@
 {
- "generated_at": "2026-12-06T11:06:49+08:00",
- "today": "2026-12-06",
+ "generated_at": "2026-12-07T11:12:55+08:00",
+ "today": "2026-12-07",
  "health": {
   "ok": false,
   "complete_count": 1296,
-  "ongoing_count": 916,
+  "ongoing_count": 918,
   "notice_found": false,
   "warnings": [
    "公告 3799 解析不到作品清單"
   ],
-  "checked_at": "2026-12-06T11:06:49+08:00"
+  "checked_at": "2026-12-07T11:12:55+08:00"
  },
  "upcoming": null,
- "newly_completed": [
-  {
-   "title": "復學老大",
-   "no": "8714",
-   "genre": "校園",
-   "likes": "5,231",
-   "href": "https://www.webtoons.com/zh-hant/school/the-dropout-returns/list?title_no=8714",
-   "thumb": "thumbs/8714.jpg"
-  }
- ],
+ "newly_completed": [],
  "completed_total": 1296,
- "ongoing_total": 916
+ "ongoing_total": 918
 }
