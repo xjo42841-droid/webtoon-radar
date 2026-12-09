@@ -1,27 +1,18 @@
 {
- "generated_at": "2026-12-08T15:29:49+08:00",
- "today": "2026-12-08",
+ "generated_at": "2026-12-09T14:32:52+08:00",
+ "today": "2026-12-09",
  "health": {
   "ok": false,
   "complete_count": 1297,
-  "ongoing_count": 920,
+  "ongoing_count": 921,
   "notice_found": false,
   "warnings": [
    "公告 3799 解析不到作品清單"
   ],
-  "checked_at": "2026-12-08T15:29:49+08:00"
+  "checked_at": "2026-12-09T14:32:52+08:00"
  },
  "upcoming": null,
- "newly_completed": [
-  {
-   "title": "皇后不能說的祕密",
-   "no": "8968",
-   "genre": "古代宮廷",
-   "likes": "4,025",
-   "href": "https://www.webtoons.com/zh-hant/eastern-palace/the-circumstances-of-the-lying-empress/list?title_no=8968",
-   "thumb": "thumbs/8968.jpg"
-  }
- ],
+ "newly_completed": [],
  "completed_total": 1297,
- "ongoing_total": 920
+ "ongoing_total": 921
 }
