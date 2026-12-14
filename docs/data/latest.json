@@ -1,18 +1,35 @@
 {
- "generated_at": "2026-12-13T17:30:31+08:00",
- "today": "2026-12-13",
+ "generated_at": "2026-12-14T17:55:10+08:00",
+ "today": "2026-12-14",
  "health": {
   "ok": false,
-  "complete_count": 1297,
-  "ongoing_count": 926,
+  "complete_count": 1299,
+  "ongoing_count": 925,
   "notice_found": false,
   "warnings": [
    "公告 3799 解析不到作品清單"
   ],
-  "checked_at": "2026-12-13T17:30:31+08:00"
+  "checked_at": "2026-12-14T17:55:10+08:00"
  },
  "upcoming": null,
- "newly_completed": [],
- "completed_total": 1297,
- "ongoing_total": 926
+ "newly_completed": [
+  {
+   "title": "[攻略短篇] 蛇新娘",
+   "no": "11572",
+   "genre": "大人系",
+   "likes": "賞我個讃",
+   "href": "https://www.webtoons.com/zh-hant/romance-m/serpent-bride/list?title_no=11572",
+   "thumb": "thumbs/11572.jpg"
+  },
+  {
+   "title": "[純情短篇] 完結後，我和男二…",
+   "no": "11573",
+   "genre": "大人系",
+   "likes": "賞我個讃",
+   "href": "https://www.webtoons.com/zh-hant/romance-m/after-the-end-with-the-sub-male-lead/list?title_no=11573",
+   "thumb": "thumbs/11573.jpg"
+  }
+ ],
+ "completed_total": 1299,
+ "ongoing_total": 925
 }
