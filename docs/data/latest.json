@@ -1,35 +1,246 @@
 {
- "generated_at": "2026-12-14T17:55:10+08:00",
- "today": "2026-12-14",
+ "generated_at": "2026-12-15T23:57:52+08:00",
+ "today": "2026-12-15",
  "health": {
-  "ok": false,
-  "complete_count": 1299,
-  "ongoing_count": 925,
-  "notice_found": false,
-  "warnings": [
-   "公告 3799 解析不到作品清單"
-  ],
-  "checked_at": "2026-12-14T17:55:10+08:00"
+  "ok": true,
+  "complete_count": 1303,
+  "ongoing_count": 924,
+  "notice_found": true,
+  "warnings": [],
+  "checked_at": "2026-12-15T23:57:52+08:00"
  },
- "upcoming": null,
+ "upcoming": {
+  "notice_no": 3805,
+  "notice_title": "【重要通知】1月最新完結名單",
+  "posted_date": "2026-12-15",
+  "switch_date": "2027-01-15",
+  "titles": [
+   "救贖：唯一的永遠",
+   "皇后不能說的祕密",
+   "復學老大",
+   "偷情計畫",
+   "Lv.999 哥布林",
+   "送丈夫入地獄的方法",
+   "現在不是享受被愛的時候",
+   "交纏",
+   "彷彿愛從不存在",
+   "黑手黨貴族",
+   "ONE POINT",
+   "我不是那種人才",
+   "洙熙0",
+   "虛假的戀愛訊號",
+   "我的鄰居總是盯著我",
+   "扒進你心裡",
+   "一繫鍾情"
+  ],
+  "days_left": 31,
+  "items": [
+   {
+    "title": "救贖：唯一的永遠",
+    "no": "9141",
+    "genre": "LGBTQ+",
+    "likes": "17,538",
+    "href": "https://www.webtoons.com/zh-hant/bl-gl/redeem/list?title_no=9141",
+    "weekday": null,
+    "status": "completed_free",
+    "thumb": "thumbs/9141.jpg"
+   },
+   {
+    "title": "皇后不能說的祕密",
+    "no": "8968",
+    "genre": "古代宮廷",
+    "likes": "4,132",
+    "href": "https://www.webtoons.com/zh-hant/eastern-palace/the-circumstances-of-the-lying-empress/list?title_no=8968",
+    "weekday": null,
+    "status": "completed_free",
+    "thumb": "thumbs/8968.jpg"
+   },
+   {
+    "title": "復學老大",
+    "no": "8714",
+    "genre": "校園",
+    "likes": "5,355",
+    "href": "https://www.webtoons.com/zh-hant/school/the-dropout-returns/list?title_no=8714",
+    "weekday": null,
+    "status": "completed_free",
+    "thumb": "thumbs/8714.jpg"
+   },
+   {
+    "title": "偷情計畫",
+    "no": "8598",
+    "genre": "愛情",
+    "likes": "14,391",
+    "href": "https://www.webtoons.com/zh-hant/romance/have-an-affair-with-me/list?title_no=8598",
+    "weekday": null,
+    "status": "completed_free",
+    "thumb": "thumbs/8598.jpg"
+   },
+   {
+    "title": "Lv.999 哥布林",
+    "no": "8594",
+    "genre": "奇幻冒險",
+    "likes": "38,379",
+    "href": "https://www.webtoons.com/zh-hant/fantasy/level-999-goblin/list?title_no=8594",
+    "weekday": null,
+    "status": "completed_free",
+    "thumb": "thumbs/8594.jpg"
+   },
+   {
+    "title": "送丈夫入地獄的方法",
+    "no": "8238",
+    "genre": "歐式宮廷",
+    "likes": "16,228",
+    "href": "https://www.webtoons.com/zh-hant/western-palace/how-to-send-your-husband-to-hell/list?title_no=8238",
+    "weekday": null,
+    "status": "completed_free",
+    "thumb": "thumbs/8238.jpg"
+   },
+   {
+    "title": "現在不是享受被愛的時候",
+    "no": "8044",
+    "genre": "歐式宮廷",
+    "likes": "16,203",
+    "href": "https://www.webtoons.com/zh-hant/western-palace/not-the-time-for-love/list?title_no=8044",
+    "weekday": null,
+    "status": "completed_free",
+    "thumb": "thumbs/8044.jpg"
+   },
+   {
+    "title": "交纏",
+    "no": "7841",
+    "genre": "愛情",
+    "likes": "8,587",
+    "href": "https://www.webtoons.com/zh-hant/romance/intertwined/list?title_no=7841",
+    "weekday": null,
+    "status": "completed_free",
+    "thumb": "thumbs/7841.jpg"
+   },
+   {
+    "title": "彷彿愛從不存在",
+    "no": "7731",
+    "genre": "愛情",
+    "likes": "18,773",
+    "href": "https://www.webtoons.com/zh-hant/romance/as-if-love-doesnt-exist/list?title_no=7731",
+    "weekday": null,
+    "status": "completed_free",
+    "thumb": "thumbs/7731.jpg"
+   },
+   {
+    "title": "黑手黨貴族",
+    "no": "7283",
+    "genre": "動作",
+    "likes": "75,548",
+    "href": "https://www.webtoons.com/zh-hant/action/the-heir/list?title_no=7283",
+    "weekday": null,
+    "status": "completed_free",
+    "thumb": "thumbs/7283.jpg"
+   },
+   {
+    "title": "ONE POINT",
+    "no": "6656",
+    "genre": "校園",
+    "likes": "8,284",
+    "href": "https://www.webtoons.com/zh-hant/school/one-point/list?title_no=6656",
+    "weekday": null,
+    "status": "completed_free",
+    "thumb": "thumbs/6656.jpg"
+   },
+   {
+    "title": "我不是那種人才",
+    "no": "5145",
+    "genre": "奇幻冒險",
+    "likes": "323,269",
+    "href": "https://www.webtoons.com/zh-hant/fantasy/not-that-kind-of-talent/list?title_no=5145",
+    "weekday": null,
+    "status": "completed_free",
+    "thumb": "thumbs/5145.jpg"
+   },
+   {
+    "title": "洙熙0",
+    "no": "3589",
+    "genre": "劇情",
+    "likes": "220,599",
+    "href": "https://www.webtoons.com/zh-hant/drama/zhuxi0/list?title_no=3589",
+    "weekday": null,
+    "status": "completed_free",
+    "thumb": "thumbs/3589.jpg"
+   },
+   {
+    "title": "虛假的戀愛訊號",
+    "no": "8065",
+    "genre": "LGBTQ+",
+    "likes": "37,200",
+    "href": "https://www.webtoons.com/zh-hant/bl-gl/false-love-signals/list?title_no=8065",
+    "weekday": null,
+    "status": "completed_free",
+    "thumb": "thumbs/8065.png"
+   },
+   {
+    "title": "我的鄰居總是盯著我",
+    "no": "5777",
+    "genre": "LGBTQ+",
+    "likes": "300,499",
+    "href": "https://www.webtoons.com/zh-hant/bl-gl/my-neighbor-always-stares-at-me/list?title_no=5777",
+    "weekday": "sunday",
+    "status": "ongoing",
+    "thumb": "thumbs/5777.png"
+   },
+   {
+    "title": "扒進你心裡",
+    "no": "10934",
+    "genre": "LGBTQ+",
+    "likes": "22,811",
+    "href": "https://www.webtoons.com/zh-hant/bl-gl/stealyourheart/list?title_no=10934",
+    "weekday": "sunday",
+    "status": "ongoing",
+    "thumb": "thumbs/10934.png"
+   },
+   {
+    "title": "一繫鍾情",
+    "no": "3748",
+    "genre": "台灣原創作品",
+    "likes": "30,120",
+    "href": "https://www.webtoons.com/zh-hant/local/fall-in-love-with-you-in-the-stars/list?title_no=3748",
+    "weekday": "friday",
+    "status": "ongoing",
+    "thumb": "thumbs/3748.png"
+   }
+  ]
+ },
  "newly_completed": [
   {
-   "title": "[攻略短篇] 蛇新娘",
-   "no": "11572",
-   "genre": "大人系",
-   "likes": "賞我個讃",
-   "href": "https://www.webtoons.com/zh-hant/romance-m/serpent-bride/list?title_no=11572",
-   "thumb": "thumbs/11572.jpg"
+   "title": "殺戮諮詢",
+   "no": "8410",
+   "genre": "驚悚",
+   "likes": "88,366",
+   "href": "https://www.webtoons.com/zh-hant/thriller/for-your-murder/list?title_no=8410",
+   "thumb": "thumbs/8410.jpg"
   },
   {
-   "title": "[純情短篇] 完結後，我和男二…",
-   "no": "11573",
+   "title": "終局追緝",
+   "no": "9620",
+   "genre": "動作",
+   "likes": "4,625",
+   "href": "https://www.webtoons.com/zh-hant/action/the-final-case/list?title_no=9620",
+   "thumb": "thumbs/9620.jpg"
+  },
+  {
+   "title": "禁慾國",
+   "no": "10970",
    "genre": "大人系",
-   "likes": "賞我個讃",
-   "href": "https://www.webtoons.com/zh-hant/romance-m/after-the-end-with-the-sub-male-lead/list?title_no=11573",
-   "thumb": "thumbs/11573.jpg"
+   "likes": "1,270",
+   "href": "https://www.webtoons.com/zh-hant/romance-m/kingdom-of-innocence/list?title_no=10970",
+   "thumb": "thumbs/10970.jpg"
+  },
+  {
+   "title": "謊言的語感",
+   "no": "8194",
+   "genre": "劇情",
+   "likes": "7,440",
+   "href": "https://www.webtoons.com/zh-hant/drama/the-nuance-of-lies/list?title_no=8194",
+   "thumb": "thumbs/8194.jpg"
   }
  ],
- "completed_total": 1299,
- "ongoing_total": 925
+ "completed_total": 1303,
+ "ongoing_total": 924
 }
